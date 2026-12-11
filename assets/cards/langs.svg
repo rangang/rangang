@@ -4,26 +4,26 @@
   <text x="395" y="36" text-anchor="end" font-size="11" fill="#565f89">按代码量占比</text>
   <text x="25" y="66" font-size="12" fill="#a9b1d6">Java</text>
   <rect x="130" y="57" width="200" height="8" rx="4" fill="#2f334d"/>
-  <rect x="130" y="57" width="55.40467848238128" height="8" rx="4" fill="#b07219"/>
-  <text x="395" y="66" text-anchor="end" font-size="11" fill="#565f89">27.7%</text>
+  <rect x="130" y="57" width="54.60221080327403" height="8" rx="4" fill="#b07219"/>
+  <text x="395" y="66" text-anchor="end" font-size="11" fill="#565f89">27.3%</text>
   <text x="25" y="86" font-size="12" fill="#a9b1d6">TypeScript</text>
   <rect x="130" y="77" width="200" height="8" rx="4" fill="#2f334d"/>
-  <rect x="130" y="77" width="44.50720511171691" height="8" rx="4" fill="#3178c6"/>
+  <rect x="130" y="77" width="44.60158711869352" height="8" rx="4" fill="#3178c6"/>
   <text x="395" y="86" text-anchor="end" font-size="11" fill="#565f89">22.3%</text>
   <text x="25" y="106" font-size="12" fill="#a9b1d6">Dart</text>
   <rect x="130" y="97" width="200" height="8" rx="4" fill="#2f334d"/>
-  <rect x="130" y="97" width="33.355840648210666" height="8" rx="4" fill="#00B4AB"/>
-  <text x="395" y="106" text-anchor="end" font-size="11" fill="#565f89">16.7%</text>
+  <rect x="130" y="97" width="32.872722890598325" height="8" rx="4" fill="#00B4AB"/>
+  <text x="395" y="106" text-anchor="end" font-size="11" fill="#565f89">16.4%</text>
   <text x="25" y="126" font-size="12" fill="#a9b1d6">Rust</text>
   <rect x="130" y="117" width="200" height="8" rx="4" fill="#2f334d"/>
-  <rect x="130" y="117" width="22.037682500982793" height="8" rx="4" fill="#dea584"/>
-  <text x="395" y="126" text-anchor="end" font-size="11" fill="#565f89">11.0%</text>
+  <rect x="130" y="117" width="23.3278117867929" height="8" rx="4" fill="#dea584"/>
+  <text x="395" y="126" text-anchor="end" font-size="11" fill="#565f89">11.7%</text>
   <text x="25" y="146" font-size="12" fill="#a9b1d6">Vue</text>
   <rect x="130" y="137" width="200" height="8" rx="4" fill="#2f334d"/>
-  <rect x="130" y="137" width="13.153532245080523" height="8" rx="4" fill="#41b883"/>
-  <text x="395" y="146" text-anchor="end" font-size="11" fill="#565f89">6.6%</text>
+  <rect x="130" y="137" width="13.51143932658979" height="8" rx="4" fill="#41b883"/>
+  <text x="395" y="146" text-anchor="end" font-size="11" fill="#565f89">6.8%</text>
   <text x="25" y="166" font-size="12" fill="#a9b1d6">HTML</text>
   <rect x="130" y="157" width="200" height="8" rx="4" fill="#2f334d"/>
-  <rect x="130" y="157" width="10.41532699874878" height="8" rx="4" fill="#e34c26"/>
-  <text x="395" y="166" text-anchor="end" font-size="11" fill="#565f89">5.2%</text>
+  <rect x="130" y="157" width="10.264473974910967" height="8" rx="4" fill="#e34c26"/>
+  <text x="395" y="166" text-anchor="end" font-size="11" fill="#565f89">5.1%</text>
 </svg>
